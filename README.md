@@ -435,11 +435,10 @@ The plots are updated continuously using Matplotlib animation.
 
 ### Experimental Results
 
-Experimental plots and video demonstrations will be added here.
+Experimental plots and video demonstrations are added to these folder see WavesharePipeline_1D_1_target.....
 
-The video demonstration will show the evolution of the tracked range as the target moves in front of the radar.
+The video demonstration will show the evolution of the tracked range as the target (tennis ball wrapped in alluminium foil) is moved in front of the radar and laterally in order to generate the loss of detection.
 
-<!-- Add experimental plot images and video links here. -->
 
 ## Current Scope and Limitations
 
